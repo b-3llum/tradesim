@@ -1,0 +1,26 @@
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* Hero: one focal point (total value); supporting stats are visibly smaller, grouped by spacing. */
+.hero { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--sp-5) var(--sp-6); flex-wrap: wrap; margin: var(--sp-2) 0 var(--sp-5); }
+.hero-label { font-size: var(--fs-md); color: var(--text-dim); }
+.hero-value { font-size: var(--fs-hero); font-weight: 650; letter-spacing: -0.025em; line-height: 1.1; margin: 2px 0 4px; transition: color var(--t-med); }
+.hero-delta { font-size: var(--fs-lg); font-weight: 500; }
+.hero-stats { display: flex; gap: var(--sp-6); margin: 0; }
+.hero-stats > div { min-width: 0; }
+.hero-stats dt { font-size: var(--fs-sm); color: var(--text-dim); }
+.hero-stats dd { margin: 2px 0 0; font-size: var(--fs-lg); font-weight: 600; }
+.hero-stats dd.sub { font-size: var(--fs-sm); font-weight: 400; }
+.dash-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: var(--sp-4); }
+.chart-box { height: 300px; }
+.chart-note { font-size: var(--fs-xs); margin: var(--sp-2) 0 0; }
+.alloc { display: flex; flex-direction: column; gap: var(--sp-3); }
+.pie-box { height: 200px; }
+.alloc-table td { padding: 6px 8px; }
+.alloc-table a { color: var(--text); text-decoration: none; }
+.alloc-table a:hover { color: var(--accent); }
+.swatch { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 8px; }
+@media (max-width: 1100px) {
+  .dash-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 700px) {
+  .hero-stats { gap: var(--sp-5); flex-wrap: wrap; }
+}

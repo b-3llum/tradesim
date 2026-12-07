@@ -1,0 +1,39 @@
+/* Shared styles for Holdings / History / Watchlist / ResetDialog (Agent C). */
+.pg-scroll { overflow-x: auto; margin: 0 calc(var(--sp-4) * -1); padding: 0 var(--sp-4); }
+.pg-panel-flush { padding: var(--sp-2) var(--sp-4) var(--sp-3); }
+.pg-head { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); flex-wrap: wrap; margin-bottom: var(--sp-4); }
+.pg-head .page-title { margin: 0; }
+.pg-sub { color: var(--text-dim); font-size: var(--fs-sm); }
+
+.pg-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: var(--sp-4) var(--sp-5); margin-bottom: var(--sp-5); padding: var(--sp-1) 0; }
+.pg-stat { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.pg-stat .label { font-size: var(--fs-sm); color: var(--text-dim); }
+.pg-stat .value { font-size: var(--fs-xl); font-weight: 600; letter-spacing: -0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pg-stat .sub { font-size: var(--fs-sm); }
+
+.pg-tk { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
+.pg-tk a { color: var(--text); font-weight: 600; text-decoration: none; }
+.pg-tk a:hover { color: var(--accent); }
+.pg-tk .name { color: var(--text-dim); font-size: var(--fs-sm); max-width: 220px; overflow: hidden; text-overflow: ellipsis; }
+
+.table tfoot td { padding: 10px; border-top: 1px solid var(--border-strong); border-bottom: 0; font-weight: 600; white-space: nowrap; }
+.table tfoot td.r { text-align: right; }
+
+.pg-alloc { display: inline-flex; align-items: center; gap: var(--sp-2); justify-content: flex-end; }
+.pg-alloc-bar { width: 48px; height: 4px; border-radius: 2px; background: var(--bg-hover); overflow: hidden; }
+.pg-alloc-bar > span { display: block; height: 100%; background: var(--accent); }
+
+.pg-pill { display: inline-block; font-size: var(--fs-xs); font-weight: 700; letter-spacing: 0.06em; padding: 2px 8px; border-radius: var(--radius-pill); }
+.pg-pill.buy { color: var(--pos); background: var(--pos-bg); }
+.pg-pill.sell { color: var(--neg); background: var(--neg-bg); }
+
+.pg-empty { display: flex; flex-direction: column; align-items: center; gap: var(--sp-3); }
+.pg-empty a { color: var(--accent); text-decoration: none; }
+.pg-empty a:hover { text-decoration: underline; }
+
+.pg-price { display: inline-block; padding: 1px 4px; margin: -1px -4px; }
+.pg-star-cell { width: 40px; padding-right: 0 !important; }
+.pg-head-actions { display: flex; align-items: center; gap: var(--sp-3); }
+
+.modal p { color: var(--text-dim); margin: 0; line-height: 1.5; }
+.modal .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
